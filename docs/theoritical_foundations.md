@@ -6,7 +6,7 @@
 ## 2. Classical and Quantum Mechanical Description
 ### 2.1 Classical picture:
 Imagine a particle of mass (m), which is moving along some direction (assume x-axis), a force is being applied to that object.
-Once we know the postion of this object/particle i.e. x(t), we can determine everyhting related to this object by the help of Newtonian equations. 
+Once we know the postion of this object/particle i.e. x(t), we can determine everyhting related to this object by the help of Newtonian equations.   
 For example;
 Once we know position, we can figure out the velocity ($v=dx/dt$), the momentum ($p=mv$), the kinetic energy ($T=(1/2)mv^2$) and so on. **But the bigger question here is how to determine x(t)?** We apply **Newton's second law: $F=ma$** to determine the postion (x(t))!
 
