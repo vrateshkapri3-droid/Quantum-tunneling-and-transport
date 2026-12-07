@@ -21,7 +21,7 @@ Here, $\hbar$ is the reduced Planck constant. It is basically Planck's constant 
 
 $$
 \hbar=\frac{h}{2\pi}
-\approx 1.055\times10^{-34}\ \mathrm{J\,s}
+\approx 1.055\times10^{-34}\ \mathrm{Js}
 $$
 ### 2.3 Classical and Quantum Similarity
 
