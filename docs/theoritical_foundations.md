@@ -79,6 +79,8 @@ $$
 
 Thus, the main similarity is that both theories describe the time evolution of a system, while the main difference lies in what is being evolved and how we interpret it.
 
+**Reference used: Introduction to quantum mechanics - Griffiths**
+
 
 
 ## 3. Time-Independent Schrödinger Equation
