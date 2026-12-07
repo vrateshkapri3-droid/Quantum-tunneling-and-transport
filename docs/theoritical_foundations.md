@@ -11,6 +11,7 @@ For example;
 Once we know position, we can figure out the velocity ($v=dx/dt$), the momentum ($p=mv$), the kinetic energy ($T=(1/2)mv^2$) and so on. **But the bigger question here is how to determine x(t)?** We apply **Newton's second law: $F=ma$** to determine the postion (x(t))!
 
 ### 2.2 Quantum Picture:
+
 Quantum mechanically we approach this question in a different way. Here, we are looking at a particle's wave function $\Psi(x,t)$ and we get it by solving the **Schrodinger's equation**:
 $$
 i\hbar\frac{\partial\Psi}{\partial t}
