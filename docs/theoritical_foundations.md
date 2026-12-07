@@ -37,9 +37,7 @@ $$
 x(0)\longrightarrow x(t)
 $$
 
-This evolution is governed by Newton's laws of motion. By knowing the initial conditions and the forces acting on the particle, we can determine its position at a later time.
-
-**2. Quantum Mechanics**
+This evolution is governed by Newton's laws of motion. By knowing the initial conditions and the forces acting on the particle, we can determine its position at a later time.**2. Quantum Mechanics**
 
 In quantum mechanics, we describe the system using a wavefunction rather than simply tracking the particle's position.
 
@@ -52,16 +50,12 @@ $$
 As time passes, the wavefunction undergoes an evolution, just as the position of a classical particle evolves with time.
 
 We can represent this evolution as:
-
 $$
 \Psi(x,0)\longrightarrow\Psi(x,t)
 $$
 
 This evolution is governed by the time-dependent Schrödinger equation:
 
-$$
-i\hbar\frac{\partial\Psi}{\partial t}
-=
 -\frac{\hbar^2}{2m}
 \frac{\partial^2\Psi}{\partial x^2}
 +V\Psi
