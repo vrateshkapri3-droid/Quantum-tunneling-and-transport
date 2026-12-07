@@ -38,6 +38,7 @@ x(0)\longrightarrow x(t)
 $$
 
 This evolution is governed by Newton's laws of motion. By knowing the initial conditions and the forces acting on the particle, we can determine its position at a later time.
+
 **2. Quantum Mechanics**
 
 In quantum mechanics, we describe the system using a wavefunction rather than simply tracking the particle's position.
