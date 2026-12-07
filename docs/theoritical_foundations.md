@@ -12,7 +12,7 @@ Once we know position, we can figure out the velocity ($v=dx/dt$), the momentum 
 
 ### 2.2 Quantum Picture:
 
-Quantum mechanically we approach this question in a different way. Here, we are looking at a particle's wave function $\Psi(x,t)$ and we get it by solving the **Schrodinger's equation**:
+**Quantum mechanically we approach this question in a different way. Here, we are looking at a particle's wave function $\Psi(x,t)$ and we get it by solving the Schrodinger's equation:
 $$
 i\hbar\frac{\partial\Psi}{\partial t}
 =
@@ -22,7 +22,7 @@ where $\hbar$ is reduced Plank's constant, it is basically Planks's constant dev
 $$
 \hbar=\frac{h}{2\pi}
 \approx 1.055\times10^{-34}\ \mathrm{J\,s}
-$$
+$$**
 ### 2.3 Classical and Quantum Similarity
 
 One important similarity between classical and quantum mechanics is that both describe how a system evolves with time.
