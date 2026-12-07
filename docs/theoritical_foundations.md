@@ -4,13 +4,13 @@
 ## 1. Introduction to Quantum Tunnelling
 
 ## 2. Classical and Quantum Mechanical Description
-## 2.1 Classical picture:
+### 2.1 Classical picture:
 Imagine a particle of mass (m), which is moving along some direction (assume x-axis), a force is being applied to that object.
 Once we know the postion of this object/particle i.e. x(t), we can determine everyhting related to this object by the help of Newtonian equations. 
 For example;
 Once we know position, we can figure out the velocity ($v=dx/dt$), the momentum ($p=mv$), the kinetic energy ($T=(1/2)mv^2$) and so on. **But the bigger question here is how to determine x(t)?** We apply **Newton's second law: $F=ma$** to determine the postion (x(t))!
 
-## 2.2 Quantum Picture:
+### 2.2 Quantum Picture:
 Quantum mechanically we approach this question in a different way. Here, we are looking at a particle's wave function $\Psi(x,t)$ and we get it by solving the **Schrodinger's equation**:
 $$
 i\hbar\frac{\partial\Psi}{\partial t}
@@ -18,22 +18,23 @@ i\hbar\frac{\partial\Psi}{\partial t}
 \hat{H}\Psi
 $$
 where $\hbar$ is reduced Plank's constant, it is basically Planks's constant devided by 2\pi.
-$\hbar=h/(2\pi)=1.05x10^-34$
-
-### 2.3 Classical and quantum similarity:
-### 2.3 Classical and Quantum Mechanical Comparison
+$$
+\hbar=\frac{h}{2\pi}
+\approx 1.055\times10^{-34}\ \mathrm{J\,s}
+$$
+### 2.3 Classical and Quantum Similarity
 
 One important similarity between classical and quantum mechanics is that both describe how a system evolves with time.
 
 **1. Classical Mechanics**
 
-In classical mechanics, we consider an object as a particle having a definite position and velocity. Suppose the particle is initially at position \(x(0)\). As time passes, its position changes according to the forces acting on it.
+In classical mechanics, we consider an object as a particle having a definite position and velocity. Suppose the particle is initially at position $x(0)$. As time passes, its position changes according to the forces acting on it.
 
 Thus, we can represent its evolution as:
 
-\[
+$$
 x(0)\longrightarrow x(t)
-\]
+$$
 
 This evolution is governed by Newton's laws of motion. By knowing the initial conditions and the forces acting on the particle, we can determine its position at a later time.
 
@@ -43,27 +44,27 @@ In quantum mechanics, we describe the system using a wavefunction rather than si
 
 At the initial time, the wavefunction is represented by:
 
-\[
+$$
 \Psi(x,0)
-\]
+$$
 
 As time passes, the wavefunction undergoes an evolution, just as the position of a classical particle evolves with time.
 
 We can represent this evolution as:
 
-\[
+$$
 \Psi(x,0)\longrightarrow\Psi(x,t)
-\]
+$$
 
 This evolution is governed by the time-dependent Schrödinger equation:
 
-\[
+$$
 i\hbar\frac{\partial\Psi}{\partial t}
 =
 -\frac{\hbar^2}{2m}
 \frac{\partial^2\Psi}{\partial x^2}
 +V\Psi
-\]
+$$
 
 Therefore, while classical mechanics describes the evolution of a particle's position, quantum mechanics describes the evolution of its wavefunction.
 
@@ -71,13 +72,13 @@ Therefore, while classical mechanics describes the evolution of a particle's pos
 
 Although both descriptions involve time evolution, the physical quantities are different.
 
-In classical mechanics, \(x(t)\) represents the definite position of the particle at a given time.
+In classical mechanics, $x(t)$ represents the definite position of the particle at a given time.
 
-In quantum mechanics, \(\Psi(x,t)\) is not the position of the particle. Instead, the squared magnitude of the wavefunction gives the probability density of finding the particle at a particular position and time:
+In quantum mechanics, $\Psi(x,t)$ is not the position of the particle. Instead, the squared magnitude of the wavefunction gives the probability density of finding the particle at a particular position and time:
 
-\[
+$$
 P(x,t)=|\Psi(x,t)|^2
-\]
+$$
 
 Thus, the main similarity is that both theories describe the time evolution of a system, while the main difference lies in what is being evolved and how we interpret it.
 
