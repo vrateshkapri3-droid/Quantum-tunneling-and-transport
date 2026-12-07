@@ -10,19 +10,17 @@ Once we know the postion of this object/particle i.e. x(t), we can determine eve
 For example;
 Once we know position, we can figure out the velocity ($v=dx/dt$), the momentum ($p=mv$), the kinetic energy ($T=(1/2)mv^2$) and so on. **But the bigger question here is how to determine x(t)?** We apply **Newton's second law: $F=ma$** to determine the postion (x(t))!
 
-### 2.2 Quantum Picture:
+### 2.2 Quantum Picture
 
-Quantum mechanically we approach this question in a different way. Here, we are looking at a particle's wave function $\Psi(x,t)$ and we get it by solving the **Schrodinger's equation**:
+This is a normal paragraph. We are studying the wavefunction $\Psi(x,t)$.
+
+The following is a mathematical equation:
+
 $$
-i\hbar\frac{\partial\Psi}{\partial t}
-=
-\hat{H}\Psi
+i\hbar\frac{\partial\Psi}{\partial t}=\hat{H}\Psi
 $$
-where $\hbar$ is reduced Plank's constant, it is basically Planks's constant devided by 2\pi.
-$$
-\hbar=\frac{h}{2\pi}
-\approx 1.055\times10^{-34}\ \mathrm{J\,s}
-$$
+
+This is another normal paragraph after the equation.
 ### 2.3 Classical and Quantum Similarity
 
 One important similarity between classical and quantum mechanics is that both describe how a system evolves with time.
