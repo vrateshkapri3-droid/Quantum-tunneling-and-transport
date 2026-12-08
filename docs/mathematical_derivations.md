@@ -2,6 +2,8 @@
 
 ## 1. Time-Independent Schrödinger Equation
 
+
+
 ## 2. Wavefunction Solutions
 
 ## 3. Boundary Conditions
