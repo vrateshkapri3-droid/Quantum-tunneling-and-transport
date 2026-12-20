@@ -90,7 +90,31 @@ Zeitschrift für Physik, 39, 828–840.
 
 Comptes Rendus de l'Académie des Sciences, 183, 24–26.
 
+### 1.3 Experimental Demonstrations and Applications
 
+**[R12] Esaki, L. (1958).**
+
+*New Phenomenon in Narrow Germanium p-n Junctions.*
+
+Physical Review, 109, 603–604 (1958).
+
+DOI: https://doi.org/10.1103/PhysRev.109.603
+
+**[R13] Giaever, I. (1960).**
+
+*Energy Gap in Superconductors Measured by Electron Tunneling.*
+
+Physical Review Letters, 5, 147–148 (1960).
+
+DOI: https://doi.org/10.1103/PhysRevLett.5.147
+
+**[R14] Binnig, G., Rohrer, H., Gerber, Ch., & Weibel, E. (1982).**
+
+*Surface Studies by Scanning Tunneling Microscopy.*
+
+Physical Review Letters, 49, 57–61 (1982).
+
+DOI: https://doi.org/10.1103/PhysRevLett.49.57
 
 
 
