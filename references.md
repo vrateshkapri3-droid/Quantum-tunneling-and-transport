@@ -116,5 +116,11 @@ Physical Review Letters, 49, 57–61 (1982).
 
 DOI: https://doi.org/10.1103/PhysRevLett.49.57
 
+### References for Section 1.4
 
+**[R15]** R. Tsu and L. Esaki, "Tunneling in a Finite Superlattice," *Applied Physics Letters*, vol. 22, no. 11, pp. 562–564, 1973.  
+https://doi.org/10.1063/1.1654509
+
+**[R16]** L. L. Chang, L. Esaki, and R. Tsu, "Resonant Tunneling in Semiconductor Double Barriers," *Applied Physics Letters*, vol. 24, no. 12, pp. 593–595, 1974.  
+https://doi.org/10.1063/1.1655067
 
