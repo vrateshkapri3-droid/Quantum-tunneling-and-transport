@@ -116,7 +116,7 @@ Physical Review Letters, 49, 57–61 (1982).
 
 DOI: https://doi.org/10.1103/PhysRevLett.49.57
 
-### References for Section 1.4
+### 1.4 Relevance to Nanoscale Semiconductor Structures
 
 **[R15]** R. Tsu and L. Esaki, "Tunneling in a Finite Superlattice," *Applied Physics Letters*, vol. 22, no. 11, pp. 562–564, 1973.  
 https://doi.org/10.1063/1.1654509
