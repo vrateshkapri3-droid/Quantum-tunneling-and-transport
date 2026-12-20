@@ -1,7 +1,6 @@
 # Literature Review
 
 ## 1. Fundamental Quantum Tunnelling
-### a-Historical background and developement
 ### 1.1 Historical Background and Development
 
 Quantum tunnelling emerged as an important consequence of the development of quantum mechanics during the 1920s. Unlike classical mechanics, where a particle cannot cross a potential energy barrier if its energy is lower than the barrier height, quantum mechanics allows a non-zero probability of finding a particle beyond such a barrier. This phenomenon became particularly significant in explaining the behaviour of atomic nuclei.
@@ -20,9 +19,21 @@ These investigations established quantum-mechanical barrier penetration as a phy
 
 The work of Gamow, Gurney and Condon represents a foundational development in quantum tunnelling. Their investigations demonstrated that quantum mechanics could explain physical processes that were classically forbidden and established an important theoretical basis for subsequent studies of particle transmission through potential barriers. This principle later became relevant to electron tunnelling in solid-state systems and nanoscale semiconductor devices.
 
-### Existing theoretical studies
-### Experimental investigatons
-### Important reserach findings
+### 1.2 Theoretical Investigations
+
+Following the initial application of quantum tunnelling to alpha decay, theoretical investigations during the late 1920s extended the concept to other physical systems, particularly electron behaviour at metal surfaces and the interaction of electrons with potential barriers.
+
+An important development came from **Lothar Nordheim (1927)**, who investigated the behaviour of electrons at metal surfaces using wave mechanics. By considering the potential barrier at the metal–vacuum interface, Nordheim demonstrated that electrons could undergo partial reflection and transmission at a potential step. This work extended the understanding of quantum-mechanical transmission beyond the nuclear context and provided an early theoretical basis for electron tunnelling phenomena.
+
+Another important contribution was made by **J. Robert Oppenheimer (1928)**, who investigated the ionisation of hydrogen atoms under the influence of a strong external electric field. His theoretical treatment demonstrated that an electron could escape from an atom through a modified potential barrier, even when its energy was insufficient to overcome the barrier classically. This phenomenon is now understood as field-induced quantum tunnelling.
+
+In 1928, **Ralph H. Fowler and Lothar Nordheim** developed a theoretical explanation of electron emission from cold metallic surfaces under intense electric fields. Their work, published as *Electron Emission in Intense Electric Fields* in the *Proceedings of the Royal Society A*, applied quantum mechanics to calculate electron transmission through a field-modified potential barrier. They derived a relationship between the emitted electron current and the applied electric field, establishing the theoretical foundation of what is now known as Fowler–Nordheim field emission.
+
+A further important development involved the application of the **Wentzel–Kramers–Brillouin (WKB) approximation** to quantum-mechanical barrier penetration. The method, developed through the independent contributions of Gregor Wentzel, Hendrik Anthony Kramers and Léon Brillouin during 1926–1927, provided an approximate mathematical approach for describing wavefunctions in slowly varying potentials. It became particularly useful for calculating transmission probabilities through non-rectangular potential barriers, where obtaining exact analytical solutions can be difficult.
+
+These theoretical developments established that quantum tunnelling was not restricted to nuclear processes. The phenomenon could also explain electron emission from metals and field-induced atomic ionisation. The resulting theoretical framework became important for subsequent investigations of electron transport through insulating barriers, metal–insulator–metal junctions and semiconductor structures.
+
+The progression from simple potential-barrier models to approximate methods for more complex potential profiles provided an important foundation for modern studies of quantum tunnelling and nanoscale electronic transport.
 
 ## 2. Electron Transport
 ### Development of electron transport theory
