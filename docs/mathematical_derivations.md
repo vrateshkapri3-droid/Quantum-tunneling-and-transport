@@ -1,7 +1,7 @@
 # Mathematical Derivations
 
 ## 1. Time-Independent Schrödinger Equation
-
+Schrödinger equation is one of the fundamental equations that will be used to determine the transport mechanism of tunnelling. Therefore understanding how it is derived becomes necessary! 
 
 
 ## 2. Wavefunction Solutions
