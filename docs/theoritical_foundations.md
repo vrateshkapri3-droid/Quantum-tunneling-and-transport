@@ -20,7 +20,7 @@ Under suitable conditions, this wavefunction can penetrate the potential barrier
 
 This means that even when the electron does not possess enough energy to overcome the barrier classically, there is still a finite probability that it can pass through it.
 
-This phenomenon is known as ###quantum tunnelling.
+This phenomenon is known as **quantum tunnelling**.
 
 It is totally different from our classical intuition and this is what makes quantum mechanics different from classical mechanics. Our intuitions doesn't work here.
 
