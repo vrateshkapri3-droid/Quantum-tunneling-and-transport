@@ -1,7 +1,30 @@
 
 # Theoretical Foundations
 
-## 1. Introduction to Quantum Tunnelling
+## 1. Introduction: Can an electron cross a potential barrier? (Thought experiment)
+Imagine an electron moving towards a potential barrier.
+
+What do you think will happen?
+
+Classical mechanics, tells us that it is impossible for an electron to cross the barrier. It will be reflected. In other words, classically a particle cannot pass through a potential barrier when its energy is insufficient to overcome it.
+
+But what happens if we look into this same question by the perspective of quantum mechanics?
+
+Will it again be reflected, or is there any other possibility?
+
+Here the things are different! Quantum mechanics gives us a totally different answer.
+
+In classical mechanics, we describe an electron using a particle trajectory. In quantum mechanics, however, its state is described by a wavefunction.
+
+Under suitable conditions, this wavefunction can penetrate the potential barrier and extend beyond it, resulting in a nonzero probability of finding the electron on the other side.
+
+This means that even when the electron does not possess enough energy to overcome the barrier classically, there is still a finite probability that it can pass through it.
+
+This phenomenon is known as ###quantum tunnelling.
+
+It is totally different from our classical intuition and this is what makes quantum mechanics different from classical mechanics. Our intuitions doesn't work here.
+
+In this project, we will investigate this phenomenon mathematically and computationally, gradually building our understanding towards quantum transport through nanoscale semiconductor structures.
 
 ## 2. Classical and Quantum Mechanical Description
 ### 2.1 Classical picture:
