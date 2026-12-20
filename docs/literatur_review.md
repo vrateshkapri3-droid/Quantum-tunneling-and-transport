@@ -37,6 +37,44 @@ These theoretical developments established that quantum tunnelling was not restr
 
 The progression from simple potential-barrier models to approximate methods for more complex potential profiles provided an important foundation for modern studies of quantum tunnelling and nanoscale electronic transport.
 
+## 1.3 Experimental Demonstrations and Applications
+
+Following the theoretical development of quantum tunnelling, experimental investigations demonstrated that barrier penetration was not merely a mathematical prediction but a physical process observable in different material systems. These experiments established the importance of tunnelling in semiconductor devices, superconducting systems and surface-science techniques.
+
+### 1.3.1 Esaki Tunnel Diode (1958)
+
+One of the most significant experimental demonstrations of electron tunnelling in semiconductor devices was reported by **Leo Esaki in 1958**. In his paper, *New Phenomenon in Narrow Germanium p-n Junctions*, Esaki investigated heavily doped germanium p-n junctions. The high doping concentration produced a very narrow depletion region, allowing electrons to tunnel through the potential barrier under suitable bias conditions.
+
+The experimental current–voltage characteristics exhibited a region of negative differential resistance, in which the current decreased as the applied voltage increased. This behaviour was explained through quantum-mechanical tunnelling between occupied and available electronic states across the junction. The discovery established the tunnel diode as an important semiconductor device based on quantum tunnelling [R12].
+
+### 1.3.2 Electron Tunnelling in Superconductors (1960)
+
+Another important experimental development was reported by **Ivar Giaever in 1960**. In his paper, *Energy Gap in Superconductors Measured by Electron Tunneling*, Giaever investigated electron tunnelling through thin insulating barriers separating metallic electrodes.
+
+By measuring the current–voltage characteristics of these junctions, he demonstrated that electron tunnelling could be used to investigate the electronic properties of superconducting materials. In particular, the measurements provided experimental evidence of the energy gap associated with the superconducting state.
+
+This work established electron tunnelling as a valuable experimental technique for investigating the electronic density of states and energy-gap properties of materials [R13].
+
+### 1.3.3 Scanning Tunnelling Microscopy (1982)
+
+A major application of quantum tunnelling in experimental physics was introduced by **Gerd Binnig, Heinrich Rohrer, Christoph Gerber and Edmund Weibel in 1982** through the development of scanning tunnelling microscopy (STM).
+
+In their paper, *Surface Studies by Scanning Tunneling Microscopy*, the researchers demonstrated surface microscopy using vacuum tunnelling. The technique involved bringing a sharp conducting tip extremely close to a conducting sample and measuring the tunnelling current between them.
+
+Because the tunnelling current depends strongly on the separation between the tip and the sample, changes in surface topography could be detected with atomic-scale resolution. Their experiments demonstrated the capability of STM to resolve individual atomic steps and surface reconstructions.
+
+This development established quantum tunnelling as a powerful tool for investigating material surfaces and atomic-scale structures [R14].
+
+### 1.3.4 Significance for Semiconductor and Nanoscale Devices
+
+The experimental developments discussed above demonstrated the importance of quantum tunnelling across different physical systems.
+
+The Esaki tunnel diode established tunnelling as an operating mechanism in semiconductor devices, while Giaever's experiments demonstrated its usefulness in investigating electronic properties of materials. The development of scanning tunnelling microscopy further demonstrated how tunnelling currents could be used to probe surfaces at atomic length scales.
+
+These investigations established an experimental foundation for the use of quantum tunnelling in modern electronic and nanoscale systems. In particular, the strong dependence of tunnelling current on barrier properties makes quantum tunnelling an important mechanism in semiconductor heterostructures and nanoscale transport devices.
+
+The experimental understanding developed through these studies provides a basis for investigating electron transmission through engineered potential barriers, which is central to the present computational study of quantum tunnelling and resonant transport.
+
 ## 2. Electron Transport
 ### Development of electron transport theory
 ### Existing transport models
