@@ -75,6 +75,20 @@ These investigations established an experimental foundation for the use of quant
 
 The experimental understanding developed through these studies provides a basis for investigating electron transmission through engineered potential barriers, which is central to the present computational study of quantum tunnelling and resonant transport.
 
+### 1.4 Relevance to Nanoscale Semiconductor Structures
+
+The experimental demonstration of electron tunnelling established its importance in semiconductor physics. As semiconductor structures became progressively smaller, tunnelling began to play an increasingly significant role in determining their electrical and transport properties. At nanometre length scales, the dimensions of a device can become comparable to the characteristic length scales of electron wavefunctions. Consequently, the motion of electrons cannot always be described adequately using classical transport models.
+
+An important development was the use of semiconductor heterostructures, in which different semiconductor materials are arranged in thin layers. These structures allow the potential experienced by electrons to be controlled through material composition and layer thickness. For example, in GaAs/AlGaAs heterostructures, a GaAs layer can be placed between two AlGaAs barriers, forming a quantum well surrounded by potential barriers.
+
+The theoretical investigation of transport in periodic and layered semiconductor structures was advanced by Tsu and Esaki [R15]. In their 1973 work, *Tunneling in a Finite Superlattice*, they calculated the transport properties of a finite superlattice using a tunnelling-based approach. Their study demonstrated how the arrangement of semiconductor layers can influence the current–voltage characteristics of a structure. This work provided an important foundation for understanding electron transport in artificially engineered semiconductor systems.
+
+A significant experimental development followed in 1974, when Chang, Esaki and Tsu [R16] demonstrated resonant tunnelling in semiconductor double-barrier structures. Their device consisted of a thin GaAs layer sandwiched between two AlGaAs barriers. They observed peaks or features in the tunnelling current at applied voltages corresponding to quasistationary states within the potential well. This demonstrated that electron transport through a semiconductor structure could be strongly influenced by the energy states supported by its confined region.
+
+These studies established that tunnelling in nanoscale semiconductor devices is not determined solely by the presence of a potential barrier. It is also influenced by the barrier thickness, barrier height, material properties, quantum confinement and the energy of incident electrons. Small changes in the structural parameters can therefore produce significant changes in the transmission probability and electrical response of a device.
+
+For the present project, these developments provide the physical motivation for investigating quantum tunnelling and electron transport in nanoscale semiconductor structures. In particular, understanding how structural parameters influence electron transmission is essential for the computational study of resonant tunnelling devices. The following sections examine the theoretical models and transport methods required to investigate these effects quantitatively.
+
 ## 2. Electron Transport
 ### Development of electron transport theory
 ### Existing transport models
