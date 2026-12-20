@@ -178,5 +178,3 @@ Thus, the main similarity is that both theories describe the time evolution of a
 ## 9. Resonant Tunnelling
 
 ## 10. Resonant Tunnelling Diodes
-
-## References
