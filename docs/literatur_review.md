@@ -127,7 +127,48 @@ These developments established that electron transport depends not only on the a
 Later transport theories incorporated the effects of scattering, non-equilibrium carrier distributions and quantum-mechanical transmission. These developments became increasingly important as semiconductor devices were reduced to dimensions where the classical assumptions of bulk transport were no longer always sufficient.
 
 This historical progression provides the foundation for examining classical and semiclassical transport models before moving towards fully quantum-mechanical descriptions of electron transport.
-### Existing transport models
+
+### 2.2 Classical and Semiclassical Transport
+
+Classical and semiclassical transport theories provide the foundation for understanding electrical conduction in semiconductor materials. These approaches describe the motion of charge carriers under applied electric fields while accounting for scattering processes that influence their momentum and energy. Although they are successful in describing many bulk semiconductor properties, their assumptions become increasingly restrictive when device dimensions approach the nanoscale.
+
+#### 2.2.1 Classical Description of Charge Transport
+
+In classical transport theory, electrons are treated approximately as particles moving through a material and undergoing collisions with lattice vibrations, impurities and other scattering centres. Their collective motion under an applied electric field produces an electrical current.
+
+The Drude model [R17], discussed previously, introduced the concept of a mean relaxation time between collisions. This provided a simple explanation of electrical conductivity in terms of carrier motion and scattering.
+
+In semiconductor physics, this description leads to the concepts of drift and diffusion. Drift refers to the motion of charge carriers under an applied electric field, whereas diffusion occurs due to spatial variations in carrier concentration. Together, these mechanisms form the basis of conventional drift-diffusion descriptions of semiconductor devices.
+
+However, a purely classical treatment does not fully account for the quantum-mechanical nature of electrons in crystalline solids. It also becomes inadequate when quantum confinement and coherent transmission through potential barriers significantly influence transport.
+
+#### 2.2.2 Semiclassical Transport and the Boltzmann Transport Equation
+
+The semiclassical approach improves upon classical transport theory by incorporating the quantum-mechanical band structure of a solid while describing the evolution of electron wave packets through equations resembling classical equations of motion.
+
+A central framework in this approach is the Boltzmann Transport Equation (BTE). It describes the evolution of the electron distribution function in position and momentum space under the influence of external forces and scattering processes.
+
+The BTE provides a systematic way to investigate non-equilibrium carrier transport. Depending on the assumptions made about the collision processes and the electronic band structure, it can be used to calculate transport properties such as electrical conductivity, mobility and diffusion.
+
+An important contribution to the kinetic description of conduction was made by R. G. Chambers [R20] in 1952. His work, *The Kinetic Formulation of Conduction Problems*, developed a kinetic treatment of conduction and became an important reference in the application of transport theory to solids.
+
+#### 2.2.3 Application to Semiconductor Electron Transport
+
+The Boltzmann transport framework has been extensively applied to semiconductor materials. In particular, it allows the effects of different scattering mechanisms to be incorporated into the description of electron motion.
+
+For example, Logan, Tang and Srinivasan [R21] investigated electron transport in silicon using a time-dependent Boltzmann-equation formalism. Their model incorporated electron-electron and intervalley electron-phonon scattering mechanisms within a relaxation-time approximation. The study demonstrated how the Boltzmann framework can be used to investigate the response of semiconductor electrons to external electric fields.
+
+Such approaches are useful for understanding transport in conventional semiconductor devices, where scattering and carrier distributions play important roles in determining electrical behaviour.
+
+#### 2.2.4 Limitations at the Nanoscale
+
+Although semiclassical transport models are powerful, their applicability depends on the physical dimensions and transport conditions of the device.
+
+When the characteristic device dimensions are much larger than relevant electron coherence and wavelength scales, semiclassical descriptions can often provide a useful approximation. However, as structures become sufficiently small, effects such as quantum confinement, tunnelling and coherent transmission can become important.
+
+In particular, the Boltzmann transport framework does not automatically describe phase-coherent tunnelling through potential barriers. A quantum-mechanical treatment is required when the transmission probability depends on the wave nature of electrons and their interaction with the device potential.
+
+This limitation motivates the use of quantum transport approaches for nanoscale semiconductor structures. The next subsection examines how the Landauer formalism provides a framework for describing electron transport in terms of quantum transmission.
 ### Contributions of Landauer and other researchers
 ### Research findings in nanoscale systems
 
