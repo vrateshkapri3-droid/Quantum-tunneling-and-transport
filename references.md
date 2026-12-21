@@ -124,3 +124,13 @@ https://doi.org/10.1063/1.1654509
 **[R16]** L. L. Chang, L. Esaki, and R. Tsu, "Resonant Tunneling in Semiconductor Double Barriers," *Applied Physics Letters*, vol. 24, no. 12, pp. 593–595, 1974.  
 https://doi.org/10.1063/1.1655067
 
+### References for Section 2.1
+
+**[R17]** P. Drude, "Zur Elektronentheorie der Metalle," *Annalen der Physik*, vol. 306, no. 3, pp. 566–613, 1900.  
+https://doi.org/10.1002/andp.19003060312
+
+**[R18]** A. Sommerfeld, "Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik," *Zeitschrift für Physik*, vol. 47, pp. 1–32, 1928.  
+https://doi.org/10.1007/BF01391052
+
+**[R19]** F. Bloch, "Über die Quantenmechanik der Elektronen in Kristallgittern," *Zeitschrift für Physik*, vol. 52, pp. 555–600, 1929.  
+https://doi.org/10.1007/BF01339455
