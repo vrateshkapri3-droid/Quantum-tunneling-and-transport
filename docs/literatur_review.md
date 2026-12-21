@@ -169,8 +169,44 @@ When the characteristic device dimensions are much larger than relevant electron
 In particular, the Boltzmann transport framework does not automatically describe phase-coherent tunnelling through potential barriers. A quantum-mechanical treatment is required when the transmission probability depends on the wave nature of electrons and their interaction with the device potential.
 
 This limitation motivates the use of quantum transport approaches for nanoscale semiconductor structures. The next subsection examines how the Landauer formalism provides a framework for describing electron transport in terms of quantum transmission.
-### Contributions of Landauer and other researchers
-### Research findings in nanoscale systems
+
+### 2.3 Quantum Transport and the Landauer Formalism
+
+The limitations of classical and semiclassical transport theories motivated the development of approaches that explicitly account for the quantum-mechanical nature of electron propagation through small conducting structures. In nanoscale systems, the transport of electrons can depend strongly on their wave properties, phase coherence and probability of transmission through potential barriers.
+
+#### 2.3.1 Development of the Landauer Approach
+
+An important contribution to quantum transport theory was made by Rolf Landauer [R22] in 1957 through his paper, *Spatial Variation of Currents and Fields Due to Localized Scatterers in Metallic Conduction*. Landauer investigated the relationship between electrical conduction and the scattering of electrons by localized obstacles. His work established an important conceptual connection between the electrical conductance of a system and the transmission of electrons through it.
+
+This approach represented a significant shift from conventional descriptions of conduction based primarily on bulk material properties. Instead, it highlighted the importance of the transmission properties of the conducting region itself.
+
+The Landauer approach became particularly useful in mesoscopic physics, where the dimensions of a conductor are sufficiently small that quantum effects can influence its transport behaviour.
+
+#### 2.3.2 Landauer–Büttiker Formalism
+
+The Landauer approach was subsequently extended to describe more complex conducting systems. In 1986, Markus Büttiker [R23] published *Four-Terminal Phase-Coherent Conductance*, in which he developed a conductance formulation for systems with four terminals under phase-coherent transport conditions.
+
+Büttiker's work extended the transmission-based description to multi-terminal conductors and established relationships between the currents and voltages measured at different contacts. This development became known as the Landauer–Büttiker formalism and provided a framework for investigating phase-coherent transport in mesoscopic systems.
+
+The formalism is particularly important when transport cannot be understood solely through bulk conductivity. Instead, the transmission probabilities between contacts and the properties of the conducting region must be considered.
+
+#### 2.3.3 Application to Quantum Tunnelling and Nanoscale Devices
+
+The Landauer formalism provides a natural framework for studying electron transport through potential barriers. In a quantum-mechanical description, an electron incident on a barrier has a finite probability of being transmitted through it, even when its energy is below the barrier height.
+
+The transmission probability depends on the properties of the potential profile and the energy of the incident electron. Consequently, changes in barrier thickness, barrier height and the electronic structure of the device can influence the resulting electrical current.
+
+This becomes especially important in semiconductor nanostructures containing quantum wells and multiple potential barriers. In such systems, transmission can increase significantly at particular electron energies because of resonant states within the structure. Therefore, the transmission spectrum provides important information about the transport behaviour of the device.
+
+#### 2.3.4 Significance for the Present Study
+
+The Landauer approach provides the theoretical connection between quantum-mechanical electron transmission and electrical conductance. This makes it directly relevant to the computational investigation of tunnelling and quantum transport in nanoscale semiconductor structures.
+
+In the present project, the transmission probability will be an important quantity for investigating how electrons propagate through potential barriers and double-barrier structures. Its dependence on electron energy and structural parameters will help identify tunnelling behaviour and resonant transmission features.
+
+The Landauer formalism therefore provides an important foundation for connecting the quantum-mechanical description of electron propagation with the electrical characteristics of nanoscale devices.
+
+
 
 ## 3. Semiconductor Heterostructures
 ### Development of semiconductor heterostructures
