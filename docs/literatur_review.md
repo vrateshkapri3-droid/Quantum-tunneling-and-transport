@@ -206,6 +206,56 @@ In the present project, the transmission probability will be an important quanti
 
 The Landauer formalism therefore provides an important foundation for connecting the quantum-mechanical description of electron propagation with the electrical characteristics of nanoscale devices.
 
+### 2.4 From Bulk Transport to Nanoscale Transport
+
+Electron transport in bulk materials is generally described using macroscopic quantities such as electrical conductivity, carrier mobility and resistivity. These quantities provide a useful description when the dimensions of a material are sufficiently large compared with the characteristic length scales associated with electron motion.
+
+However, when the dimensions of a conducting structure are reduced to the nanometre scale, the transport behaviour can change significantly. The electron mean free path, Fermi wavelength and phase-coherence length become important in determining which transport regime is applicable.
+
+#### 2.4.1 Diffusive Transport
+
+In diffusive transport, electrons undergo repeated scattering events while moving through a material. These scattering processes can arise from lattice vibrations, impurities, defects and other interactions.
+
+When the device dimensions are considerably larger than the electron mean free path, the motion of electrons can be described statistically. Their transport properties are influenced by the cumulative effect of scattering events.
+
+This regime is commonly encountered in conventional bulk conductors and semiconductor devices. Classical and semiclassical transport models, including the Boltzmann transport equation, are frequently used to describe such systems.
+
+#### 2.4.2 Ballistic Transport
+
+As the dimensions of a conducting structure become comparable to or smaller than the electron mean free path, electrons may travel through the device with relatively few scattering events. This is known as ballistic transport.
+
+In this regime, the boundaries and geometry of the device can strongly influence electron propagation. The transport process becomes sensitive to the transmission properties of the conducting region rather than being determined only by bulk material parameters.
+
+Beenakker and van Houten [R24], in their comprehensive 1991 review, *Quantum Transport in Semiconductor Nanostructures*, discussed ballistic transport and its significance in semiconductor nanostructures. Their work examined how artificially engineered potential landscapes in semiconductor systems provide opportunities to investigate transport phenomena that are difficult to observe in conventional bulk materials.
+
+#### 2.4.3 Phase-Coherent Quantum Transport
+
+In sufficiently small structures, electrons may retain their quantum-mechanical phase information while travelling through the device. When the phase-coherence length exceeds the relevant device dimensions, interference between different electron propagation paths can influence the transport properties.
+
+This behaviour is known as phase-coherent transport. It allows quantum-mechanical effects such as interference, coherent scattering and resonant transmission to become important.
+
+The review by Beenakker and van Houten [R24] provides a detailed discussion of quantum transport phenomena in semiconductor nanostructures, including weak localization, conductance fluctuations, quantum point contacts and tunnelling.
+
+It is important to distinguish ballistic transport from phase-coherent transport. Ballistic transport concerns the suppression of scattering over the device length, whereas phase coherence concerns the preservation of quantum phase information. A device can exhibit one without necessarily exhibiting the other.
+
+#### 2.4.4 Importance for Nanoscale Semiconductor Devices
+
+The transition from bulk to nanoscale transport has important consequences for semiconductor device modelling. In conventional bulk structures, transport can often be described using average carrier properties and scattering rates. However, in nanoscale devices containing thin barriers and confined regions, the electron wave nature can directly influence the transmission characteristics.
+
+For structures containing one or more potential barriers, electrons may undergo quantum tunnelling. In double-barrier structures, the presence of confined states can additionally produce resonant transmission at particular energies.
+
+Therefore, the electrical behaviour of nanoscale semiconductor structures depends on several factors, including:
+
+- Electron energy and effective mass.
+- Potential barrier height and thickness.
+- Quantum confinement within the device.
+- Electron transmission and reflection probabilities.
+- Scattering and phase-coherence effects.
+
+These considerations establish the need for quantum-mechanical transport models when investigating tunnelling and resonant transmission in nanoscale structures.
+
+For the present project, this transition provides the motivation for studying electron transport through one-dimensional potential barriers and double-barrier semiconductor structures. By calculating transmission as a function of electron energy and structural parameters, the computational investigation will examine how quantum effects influence the transport characteristics of these devices.
+
 
 
 ## 3. Semiconductor Heterostructures
