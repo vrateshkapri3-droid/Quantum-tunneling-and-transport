@@ -90,7 +90,43 @@ These studies established that tunnelling in nanoscale semiconductor devices is 
 For the present project, these developments provide the physical motivation for investigating quantum tunnelling and electron transport in nanoscale semiconductor structures. In particular, understanding how structural parameters influence electron transmission is essential for the computational study of resonant tunnelling devices. The following sections examine the theoretical models and transport methods required to investigate these effects quantitatively.
 
 ## 2. Electron Transport
-### Development of electron transport theory
+### 2.1 Historical Development of Electron Transport Models
+
+The development of electron transport theory began with attempts to understand how electrons move through conducting materials and produce electrical current. Early models treated conduction electrons as particles moving through a metal, while later theories incorporated quantum mechanics and the electronic structure of solids. This progression established the foundation for modern descriptions of charge transport in semiconductors and nanoscale devices.
+
+#### 2.1.1 Drude's Classical Electron Theory
+
+In 1900, Paul Drude [R17] developed a classical electron theory of metals in which conduction electrons were treated as a gas of freely moving particles. In this model, electrons move through a metal and undergo collisions with the surrounding atomic structure. The average time between collisions, known as the relaxation time, plays an important role in determining the electrical conductivity.
+
+Drude's model provided a microscopic interpretation of electrical conduction and explained several basic features of metallic transport. However, because it relied on classical mechanics and classical statistical mechanics, it could not adequately explain certain experimental observations, particularly the electronic contribution to the specific heat of metals.
+
+Despite these limitations, the Drude model established an important starting point for understanding electrical transport in solids.
+
+#### 2.1.2 Sommerfeld's Quantum Mechanical Improvement
+
+A major improvement was introduced by Arnold Sommerfeld in 1928 [R18]. In his work, *Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik*, Sommerfeld incorporated Fermi–Dirac statistics into the electron theory of metals.
+
+Unlike the classical Drude model, which used Maxwell–Boltzmann statistics, Sommerfeld's approach recognised that electrons are fermions and must obey the Pauli exclusion principle. This provided a more accurate description of the distribution of electrons among available energy states.
+
+The Sommerfeld model successfully addressed important limitations of the classical theory, particularly the electronic contribution to the specific heat of metals. However, it still treated the electron motion using an approximately free-electron picture and did not fully account for the periodic potential of a crystalline lattice.
+
+#### 2.1.3 Bloch's Quantum Theory of Electrons in Crystals
+
+A further development came from Felix Bloch [R19], whose 1929 work, *Über die Quantenmechanik der Elektronen in Kristallgittern*, investigated the quantum-mechanical behaviour of electrons in periodic crystal lattices.
+
+Bloch demonstrated that the periodic potential of a crystal lattice fundamentally influences the allowed electronic states. This work established the foundation for Bloch states and the modern understanding of electronic band structures in crystalline solids.
+
+The incorporation of the crystal lattice into the quantum description of electrons was particularly important for semiconductor physics. It provided the basis for understanding allowed energy bands, forbidden energy gaps and the behaviour of charge carriers in different materials.
+
+#### 2.1.4 Evolution Towards Modern Transport Theory
+
+The progression from Drude's classical model to Sommerfeld's quantum statistical description and Bloch's treatment of electrons in periodic lattices represents an important transition in the understanding of electrical conduction.
+
+These developments established that electron transport depends not only on the applied electric field and collisions but also on the statistical distribution of electrons and the electronic structure of the material.
+
+Later transport theories incorporated the effects of scattering, non-equilibrium carrier distributions and quantum-mechanical transmission. These developments became increasingly important as semiconductor devices were reduced to dimensions where the classical assumptions of bulk transport were no longer always sufficient.
+
+This historical progression provides the foundation for examining classical and semiclassical transport models before moving towards fully quantum-mechanical descriptions of electron transport.
 ### Existing transport models
 ### Contributions of Landauer and other researchers
 ### Research findings in nanoscale systems
