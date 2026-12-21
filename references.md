@@ -151,5 +151,11 @@ https://doi.org/10.1147/rd.13.0223
 **[R23]** M. Büttiker, "Four-Terminal Phase-Coherent Conductance," *Physical Review Letters*, vol. 57, no. 14, pp. 1761–1764, 1986.  
 https://doi.org/10.1103/PhysRevLett.57.1761
 
+### References for Section 2.4
 
+**[R24]** C. W. J. Beenakker and H. van Houten, "Quantum Transport in Semiconductor Nanostructures," *Solid State Physics*, vol. 44, pp. 1–228, 1991.  
+https://doi.org/10.1016/S0081-1947(08)60091-0
+
+An accessible version of the review is available here:  
+https://arxiv.org/abs/cond-mat/0412664
 
