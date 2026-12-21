@@ -143,5 +143,13 @@ https://doi.org/10.1088/0370-1298/65/6/114
 **[R21]** L. R. Logan, H. H. K. Tang, and G. R. Srinivasan, "Analytic Solutions to the Boltzmann Equation for Electron Transport in Silicon," *Physical Review B*, vol. 43, pp. 6581–6585, 1991.  
 https://doi.org/10.1103/PhysRevB.43.6581
 
+### References for Section 2.3
+
+**[R22]** R. Landauer, "Spatial Variation of Currents and Fields Due to Localized Scatterers in Metallic Conduction," *IBM Journal of Research and Development*, vol. 1, no. 3, pp. 223–231, 1957.  
+https://doi.org/10.1147/rd.13.0223
+
+**[R23]** M. Büttiker, "Four-Terminal Phase-Coherent Conductance," *Physical Review Letters*, vol. 57, no. 14, pp. 1761–1764, 1986.  
+https://doi.org/10.1103/PhysRevLett.57.1761
+
 
 
