@@ -134,3 +134,14 @@ https://doi.org/10.1007/BF01391052
 
 **[R19]** F. Bloch, "Über die Quantenmechanik der Elektronen in Kristallgittern," *Zeitschrift für Physik*, vol. 52, pp. 555–600, 1929.  
 https://doi.org/10.1007/BF01339455
+
+### References for Section 2.2
+
+**[R20]** R. G. Chambers, "The Kinetic Formulation of Conduction Problems," *Proceedings of the Physical Society. Section A*, vol. 65, no. 6, pp. 458–459, 1952.  
+https://doi.org/10.1088/0370-1298/65/6/114
+
+**[R21]** L. R. Logan, H. H. K. Tang, and G. R. Srinivasan, "Analytic Solutions to the Boltzmann Equation for Electron Transport in Silicon," *Physical Review B*, vol. 43, pp. 6581–6585, 1991.  
+https://doi.org/10.1103/PhysRevB.43.6581
+
+
+
