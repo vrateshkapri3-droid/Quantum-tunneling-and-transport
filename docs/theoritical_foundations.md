@@ -346,7 +346,8 @@ For a finite-width barrier, the wavefunction can extend beyond the barrier, resu
 
 This phenomenon is known as **quantum tunnelling**.
 
-"Quantum tunnelling through a rectangular potential barrier":
+**"Quantum tunnelling through a rectangular potential barrier":**
+
 ![Quantum tunnelling through a rectangular potential barrier](../particle_encountering_barrier.jpg)
 
 **2. Particle Confined Within a Potential Well**
@@ -355,7 +356,8 @@ A potential well provides another important application of the Schrödinger equa
 
 When a particle is confined within a potential well, solving the equation under appropriate boundary conditions determines its allowed energy states and corresponding wavefunctions.
 
-<!-- TODO: add figure "Quantum particle confined in a potential well":
+**"Quantum particle confined in a potential well":**
+
 ![Quantum particle confined in a potential well](path/to/image.png) -->
 
 These confined states are particularly important in semiconductor heterostructures, where thin semiconductor layers can create quantum wells.
