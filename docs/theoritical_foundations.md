@@ -168,13 +168,13 @@ Thus, the main similarity is that both theories describe the time evolution of a
 
 Classical mechanics provides a framework for describing the motion of macroscopic objects through quantities such as position, velocity, momentum and energy. However, as experiments began revealing the behaviour of matter and radiation at microscopic scales, it became evident that classical mechanics alone could not explain all physical phenomena.
 
-An important step towards understanding this behaviour came from Louis de Broglie, who proposed that matter, just like light, exhibits wave-like properties. According to his hypothesis, a particle with momentum \(p\) is associated with a wavelength given by
+An important step towards understanding this behaviour came from Louis de Broglie, who proposed that matter, just like light, exhibits wave-like properties. According to his hypothesis, a particle with momentum $p$ is associated with a wavelength given by
 
-\[
+$$
 \boxed{\lambda = \frac{h}{p}}
-\]
+$$
 
-where \(h\) is Planck's constant and \(p\) is the momentum of the particle.
+where $h$ is Planck's constant and $p$ is the momentum of the particle.
 
 This proposal introduced the concept of matter waves and raised an important question: **If particles exhibit wave-like behaviour, how can we mathematically describe and predict their behaviour?**
 
@@ -190,45 +190,31 @@ In this section, we introduce both the time-independent and time-dependent forms
 
 The time-independent Schrödinger equation describes the spatial behaviour of a quantum system when its Hamiltonian does not explicitly depend on time.
 
-For a particle of mass \(m\) moving in one dimension under a potential energy function \(V(x)\), the equation is
+For a particle of mass $m$ moving in one dimension under a potential energy function $V(x)$, the equation is
 
-\[
-\boxed{
--\frac{\hbar^2}{2m}
-\frac{d^2\psi(x)}{dx^2}
-+
-V(x)\psi(x)
-=
-E\psi(x)
-}
-\]
+$$
+\boxed{ -\frac{\hbar^2}{2m} \frac{d^2\psi(x)}{dx^2} + V(x)\psi(x) = E\psi(x) }
+$$
 
 where:
 
-- \(\hbar\) is the reduced Planck constant, defined as
-
-  \[
-  \hbar = \frac{h}{2\pi}
-  \]
-
-- \(m\) is the mass of the particle.
-- \(\psi(x)\) is the spatial wavefunction.
-- \(V(x)\) represents the potential energy as a function of position.
-- \(E\) represents the energy eigenvalue of the quantum state.
+- $\hbar$ is the reduced Planck constant, defined as $\hbar = \frac{h}{2\pi}$
+- $m$ is the mass of the particle.
+- $\psi(x)$ is the spatial wavefunction.
+- $V(x)$ represents the potential energy as a function of position.
+- $E$ represents the energy eigenvalue of the quantum state.
 
 The equation can also be expressed using the Hamiltonian operator:
 
-\[
+$$
 \boxed{\hat{H}\psi(x)=E\psi(x)}
-\]
+$$
 
 where the Hamiltonian operator for a one-dimensional particle is
 
-\[
-\hat{H}=
--\frac{\hbar^2}{2m}
-\frac{d^2}{dx^2}+V(x)
-\]
+$$
+\hat{H}= -\frac{\hbar^2}{2m} \frac{d^2}{dx^2}+V(x)
+$$
 
 The Hamiltonian represents the total energy operator of the system, consisting of kinetic and potential energy contributions.
 
@@ -240,31 +226,27 @@ Its physical significance can be understood through the following points:
 
 **1. Wavefunction and Quantum State**
 
-The spatial wavefunction \(\psi(x)\) describes the quantum state of the particle in position space. Unlike a classical trajectory, it does not specify a definite position of the particle.
+The spatial wavefunction $\psi(x)$ describes the quantum state of the particle in position space. Unlike a classical trajectory, it does not specify a definite position of the particle.
 
 **2. Probability Density**
 
 According to the Born interpretation, the squared magnitude of the wavefunction gives the probability density of finding the particle at a particular position:
 
-\[
+$$
 \boxed{P(x)=|\psi(x)|^2}
-\]
+$$
 
-The probability of finding the particle between positions \(x_1\) and \(x_2\) is therefore
+The probability of finding the particle between positions $x_1$ and $x_2$ is therefore
 
-\[
-P(x_1\leq x\leq x_2)
-=
-\int_{x_1}^{x_2}|\psi(x)|^2\,dx
-\]
+$$
+P(x_1\leq x\leq x_2) = \int_{x_1}^{x_2}|\psi(x)|^2\,dx
+$$
 
 For a normalized wavefunction,
 
-\[
-\boxed{
-\int_{-\infty}^{\infty}|\psi(x)|^2\,dx=1
-}
-\]
+$$
+\boxed{ \int_{-\infty}^{\infty}|\psi(x)|^2\,dx=1 }
+$$
 
 **3. Allowed Energy States**
 
@@ -280,51 +262,39 @@ While the time-independent equation describes stationary states and their spatia
 
 The time-dependent Schrödinger equation describes how the quantum state evolves with time.
 
-For a particle of mass \(m\) moving in one dimension, its general form is
+For a particle of mass $m$ moving in one dimension, its general form is
 
-\[
-\boxed{
-i\hbar\frac{\partial\Psi(x,t)}{\partial t}
-=
-\left[
--\frac{\hbar^2}{2m}
-\frac{\partial^2}{\partial x^2}
-+
-V(x,t)
-\right]\Psi(x,t)
-}
-\]
+$$
+\boxed{ i\hbar\frac{\partial\Psi(x,t)}{\partial t} = \left[ -\frac{\hbar^2}{2m} \frac{\partial^2}{\partial x^2} + V(x,t) \right]\Psi(x,t) }
+$$
 
 where:
 
-- \(i\) is the imaginary unit.
-- \(\hbar\) is the reduced Planck constant.
-- \(\Psi(x,t)\) is the time-dependent wavefunction.
-- \(m\) is the mass of the particle.
-- \(V(x,t)\) is the potential energy, which may depend on both position and time.
+- $i$ is the imaginary unit.
+- $\hbar$ is the reduced Planck constant.
+- $\Psi(x,t)$ is the time-dependent wavefunction.
+- $m$ is the mass of the particle.
+- $V(x,t)$ is the potential energy, which may depend on both position and time.
 
 The equation can also be written in its general operator form:
 
-\[
-\boxed{
-i\hbar\frac{\partial}{\partial t}
-\Psi(x,t)=\hat{H}\Psi(x,t)
-}
-\]
+$$
+\boxed{ i\hbar\frac{\partial}{\partial t} \Psi(x,t)=\hat{H}\Psi(x,t) }
+$$
 
-Here, \(\hat{H}\) is the Hamiltonian operator representing the total energy of the system.
+Here, $\hat{H}$ is the Hamiltonian operator representing the total energy of the system.
 
-The time-dependent wavefunction contains information about the quantum state as it evolves. Its squared magnitude gives the probability density of finding the particle at position \(x\) and time \(t\):
+The time-dependent wavefunction contains information about the quantum state as it evolves. Its squared magnitude gives the probability density of finding the particle at position $x$ and time $t$:
 
-\[
+$$
 \boxed{P(x,t)=|\Psi(x,t)|^2}
-\]
+$$
 
 For a normalized state,
 
-\[
+$$
 \int_{-\infty}^{\infty}|\Psi(x,t)|^2\,dx=1
-\]
+$$
 
 Therefore, the time-dependent Schrödinger equation provides the mathematical framework for describing the evolution of quantum systems.
 
@@ -336,21 +306,19 @@ The time-dependent Schrödinger equation is the general equation governing the e
 
 In this case, the wavefunction can be expressed as
 
-\[
+$$
 \Psi(x,t)=\psi(x)T(t)
-\]
+$$
 
-where \(\psi(x)\) represents the spatial part and \(T(t)\) represents the temporal part.
+where $\psi(x)$ represents the spatial part and $T(t)$ represents the temporal part.
 
 For an energy eigenstate, the resulting time-dependent wavefunction takes the form
 
-\[
-\boxed{
-\Psi(x,t)=\psi(x)e^{-iEt/\hbar}
-}
-\]
+$$
+\boxed{ \Psi(x,t)=\psi(x)e^{-iEt/\hbar} }
+$$
 
-Here, \(\psi(x)\) satisfies the time-independent Schrödinger equation, while the exponential term describes its time evolution.
+Here, $\psi(x)$ satisfies the time-independent Schrödinger equation, while the exponential term describes its time evolution.
 
 This relationship shows that the time-independent equation can be obtained as the spatial eigenvalue equation associated with the time-dependent Schrödinger equation for a time-independent Hamiltonian.
 
@@ -364,11 +332,11 @@ Two important situations relevant to our investigation are potential barriers an
 
 **1. Particle Encountering a Potential Barrier**
 
-Consider a particle approaching a potential barrier with energy \(E\), where the barrier height is \(V_0\), such that
+Consider a particle approaching a potential barrier with energy $E$, where the barrier height is $V_0$, such that
 
-\[
+$$
 E<V_0
-\]
+$$
 
 According to classical mechanics, the particle cannot cross the barrier because it does not possess sufficient energy to overcome it.
 
@@ -378,7 +346,8 @@ For a finite-width barrier, the wavefunction can extend beyond the barrier, resu
 
 This phenomenon is known as **quantum tunnelling**.
 
-![Quantum tunnelling through a rectangular potential barrier]
+<!-- TODO: add figure "Quantum tunnelling through a rectangular potential barrier":
+![Quantum tunnelling through a rectangular potential barrier](path/to/image.png) -->
 
 **2. Particle Confined Within a Potential Well**
 
@@ -386,7 +355,8 @@ A potential well provides another important application of the Schrödinger equa
 
 When a particle is confined within a potential well, solving the equation under appropriate boundary conditions determines its allowed energy states and corresponding wavefunctions.
 
-![Quantum particle confined in a potential well]
+<!-- TODO: add figure "Quantum particle confined in a potential well":
+![Quantum particle confined in a potential well](path/to/image.png) -->
 
 These confined states are particularly important in semiconductor heterostructures, where thin semiconductor layers can create quantum wells.
 
