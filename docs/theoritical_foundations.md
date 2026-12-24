@@ -346,8 +346,8 @@ For a finite-width barrier, the wavefunction can extend beyond the barrier, resu
 
 This phenomenon is known as **quantum tunnelling**.
 
-<!-- TODO: add figure "Quantum tunnelling through a rectangular potential barrier":
-![Quantum tunnelling through a rectangular potential barrier](path/to/image.png) -->
+"Quantum tunnelling through a rectangular potential barrier":
+![Quantum tunnelling through a rectangular potential barrier](../particle_encountering_barrier.jpg)
 
 **2. Particle Confined Within a Potential Well**
 
