@@ -124,3 +124,38 @@ https://doi.org/10.1063/1.1654509
 **[R16]** L. L. Chang, L. Esaki, and R. Tsu, "Resonant Tunneling in Semiconductor Double Barriers," *Applied Physics Letters*, vol. 24, no. 12, pp. 593–595, 1974.  
 https://doi.org/10.1063/1.1655067
 
+### References for Section 2.1
+
+**[R17]** P. Drude, "Zur Elektronentheorie der Metalle," *Annalen der Physik*, vol. 306, no. 3, pp. 566–613, 1900.  
+https://doi.org/10.1002/andp.19003060312
+
+**[R18]** A. Sommerfeld, "Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik," *Zeitschrift für Physik*, vol. 47, pp. 1–32, 1928.  
+https://doi.org/10.1007/BF01391052
+
+**[R19]** F. Bloch, "Über die Quantenmechanik der Elektronen in Kristallgittern," *Zeitschrift für Physik*, vol. 52, pp. 555–600, 1929.  
+https://doi.org/10.1007/BF01339455
+
+### References for Section 2.2
+
+**[R20]** R. G. Chambers, "The Kinetic Formulation of Conduction Problems," *Proceedings of the Physical Society. Section A*, vol. 65, no. 6, pp. 458–459, 1952.  
+https://doi.org/10.1088/0370-1298/65/6/114
+
+**[R21]** L. R. Logan, H. H. K. Tang, and G. R. Srinivasan, "Analytic Solutions to the Boltzmann Equation for Electron Transport in Silicon," *Physical Review B*, vol. 43, pp. 6581–6585, 1991.  
+https://doi.org/10.1103/PhysRevB.43.6581
+
+### References for Section 2.3
+
+**[R22]** R. Landauer, "Spatial Variation of Currents and Fields Due to Localized Scatterers in Metallic Conduction," *IBM Journal of Research and Development*, vol. 1, no. 3, pp. 223–231, 1957.  
+https://doi.org/10.1147/rd.13.0223
+
+**[R23]** M. Büttiker, "Four-Terminal Phase-Coherent Conductance," *Physical Review Letters*, vol. 57, no. 14, pp. 1761–1764, 1986.  
+https://doi.org/10.1103/PhysRevLett.57.1761
+
+### References for Section 2.4
+
+**[R24]** C. W. J. Beenakker and H. van Houten, "Quantum Transport in Semiconductor Nanostructures," *Solid State Physics*, vol. 44, pp. 1–228, 1991.  
+https://doi.org/10.1016/S0081-1947(08)60091-0
+
+An accessible version of the review is available here:  
+https://arxiv.org/abs/cond-mat/0412664
+
