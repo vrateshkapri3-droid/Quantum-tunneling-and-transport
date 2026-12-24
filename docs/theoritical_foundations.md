@@ -335,7 +335,7 @@ Two important situations relevant to our investigation are potential barriers an
 Consider a particle approaching a potential barrier with energy $E$, where the barrier height is $V_0$, such that
 
 $$
-E<V_0
+E \lt V_0
 $$
 
 According to classical mechanics, the particle cannot cross the barrier because it does not possess sufficient energy to overcome it.
