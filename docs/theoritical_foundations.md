@@ -371,18 +371,18 @@ In this project, the Schrödinger equation will serve as the starting point for 
 We will use it to study wavefunction behaviour in different potential configurations, calculate transmission probabilities and eventually understand resonant tunnelling through semiconductor double-barrier structures.
 
 The mathematical treatment of these systems, including the detailed derivations and solutions, is presented separately in `mathematical_derivations.md`.
-## 4. Time-Independent Schrödinger Equation
 
-## 5. Potential Barriers and Potential Wells
 
-## 6. Reflection and Transmission
+## 4. Potential Barriers and Potential Wells
 
-## 7. Quantum Transport
+## 5. Reflection and Transmission
 
-## 8. Landauer Formalism
+## 6. Quantum Transport
 
-## 9. Semiconductor Heterostructures
+## 7. Landauer Formalism
 
-## 10. Resonant Tunnelling
+## 8. Semiconductor Heterostructures
+
+## 9. Resonant Tunnelling
 
 ## 11. Resonant Tunnelling Diodes
