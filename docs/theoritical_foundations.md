@@ -358,7 +358,7 @@ When a particle is confined within a potential well, solving the equation under 
 
 **"Quantum particle confined in a potential well":**
 
-![Quantum particle confined in a potential well](path/to/image.png) -->
+![Quantum particle confined in a potential well](../particle_in_well.jpeg)
 
 These confined states are particularly important in semiconductor heterostructures, where thin semiconductor layers can create quantum wells.
 
