@@ -1,7 +1,6 @@
 # Computational Implementations
 
 ## 1. Introduction
-### Purpose of computational modelling.
 ### Purpose of Computational Modelling
 
 The primary purpose of computational modelling in this project is to investigate quantum mechanical phenomena governing electron transport in nanoscale semiconductor structures. At these length scales, classical descriptions of electron motion are often insufficient, and quantum mechanical effects such as wave-like behaviour, tunnelling, and resonant transmission become increasingly important.
@@ -20,7 +19,6 @@ The computational approach aims to:
 
 Ultimately, computational modelling serves as a bridge between the theoretical foundations of quantum mechanics and the physical understanding of nanoscale semiconductor transport. It also provides a foundation for extending the investigation towards more complex quantum device structures.
 
-### Role of numerical simulations in this investigation.
 ### Role of Numerical Simulations in This Investigation
 
 Numerical simulations play an important role in investigating quantum mechanical systems whose behaviour cannot always be described conveniently through analytical solutions. By solving the governing equations computationally, it becomes possible to examine how changes in physical parameters influence the behaviour of quantum particles.
