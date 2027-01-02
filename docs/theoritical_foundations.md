@@ -20,7 +20,7 @@ This means that even when the electron does not possess enough energy to overcom
 
 This phenomenon is known as **quantum tunnelling**.
 
-![Classical vs Quantum Tunnelling](../classical_vs_quantum.png)
+![Classical vs Quantum Tunnelling](../assets/classical_vs_quantum.png)
 
 This is very different from our classical intuition, and it is one of the fascinating features of quantum mechanics. Our classical intuition does not always work at the quantum scale.
 
@@ -348,7 +348,7 @@ This phenomenon is known as **quantum tunnelling**.
 
 **"Quantum tunnelling through a rectangular potential barrier":**
 
-![Quantum tunnelling through a rectangular potential barrier](../particle_encountering_barrier.jpg)
+![Quantum tunnelling through a rectangular potential barrier](../assets/particle_encountering_barrier.jpg)
 
 **2. Particle Confined Within a Potential Well**
 
@@ -358,7 +358,7 @@ When a particle is confined within a potential well, solving the equation under 
 
 **"Quantum particle confined in a potential well":**
 
-![Quantum particle confined in a potential well](../particle_in_well.jpeg)
+![Quantum particle confined in a potential well](../assets/particle_in_well.jpeg)
 
 These confined states are particularly important in semiconductor heterostructures, where thin semiconductor layers can create quantum wells.
 

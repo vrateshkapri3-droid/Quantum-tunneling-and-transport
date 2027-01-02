@@ -51,3 +51,5 @@ axes[1].grid(True)
 
 plt.tight_layout()
 plt.show()
+
+""" The obtained figure can be seen in /computational_implementations.md """
